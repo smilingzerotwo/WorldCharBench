@@ -54,6 +54,21 @@ runtime caches
 Only dataset manifests and documentation are tracked, so the repository stays
 small and reproducible.
 
+The image data is hosted separately:
+
+```text
+https://github.com/smilingzerotwo/worldcharbench-data
+```
+
+After cloning this code repository, place or clone the data repository so that
+the project contains the following paths:
+
+```text
+data/queries/
+data/worlds/
+data/manifests/
+```
+
 ## Benchmark Data Format
 
 WorldCharBench uses three main manifest files:
