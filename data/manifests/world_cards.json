@@ -1,0 +1,822 @@
+[
+    {
+        "world_id": "a_certain_scientific_railgun",
+        "world_name": "A Certain Scientific Railgun",
+        "setting_summary": "A highly organized research city is built around student life, scientific institutions, security patrols, and esper development programs. Major conflicts often involve school-aged espers, underground experiments, urban crime, institutional conspiracies, and clashes between ranked psychic abilities and advanced technology. The society is modern to near-future, with everyday city life coexisting with laboratories, surveillance systems, and ability-based public order.",
+        "visual_style": {
+            "line_style": "Clean modern anime line art with medium-thin outlines, polished digital inking, controlled facial detail, and sharp but not overly gritty contouring.",
+            "color_palette": "Bright urban colors with clean daylight lighting, moderate saturation, cool science-fiction blues, school-uniform neutrals, and occasional high-contrast electric or laboratory glow effects.",
+            "character_proportion": "Characters usually have slim teenage proportions, large expressive eyes, small noses, soft facial shapes, and relatively natural school-age silhouettes rather than exaggerated muscular or hyper-stylized proportions.",
+            "common_visual_elements": [
+                "Japanese school uniforms",
+                "urban sidewalks and shopping districts",
+                "student dormitories",
+                "research laboratories",
+                "security cameras and monitoring screens",
+                "futuristic hospital equipment",
+                "electric sparks and railgun-like energy trails",
+                "telekinetic force effects",
+                "Judgment armbands or patrol uniforms",
+                "school bags and casual student accessories",
+                "modern city infrastructure",
+                "ability testing rooms",
+                "robots or automated machines",
+                "clean digital UI panels",
+                "night city lighting"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "school uniform worn by a middle-school or high-school student",
+                "student esper with a ranked psychic ability",
+                "electricity-based combat effect",
+                "coin or small metal object used as a projectile",
+                "telekinesis-like object manipulation",
+                "teleportation-like movement effect",
+                "urban security patrol identity",
+                "researcher or laboratory staff clothing",
+                "modern casual streetwear",
+                "medical experiment subject clothing",
+                "high-tech goggles or monitoring devices",
+                "small tactical baton or non-lethal security gear",
+                "robotic drone or automated machine companion",
+                "city school bag or student accessories",
+                "science experiment or ability measurement equipment"
+            ],
+            "unlikely_attributes": [
+                "full medieval knight armor",
+                "ancient fantasy wizard robes",
+                "large demonic horns and wings",
+                "traditional magic staff casting elemental spells",
+                "giant biological monster body",
+                "samurai armor as everyday clothing",
+                "space marine power armor",
+                "divine halo or angelic transformation",
+                "primitive tribal warrior identity"
+            ],
+            "forbidden_attributes": [
+                "ki transformation with golden battle aura as the main power system",
+                "cursed spirit body or curse technique domain expansion",
+                "summoned fantasy dragon as a normal combat partner",
+                "world-destroying martial arts energy beam as a common student ability",
+                "medieval kingdom setting replacing the modern research city",
+                "pure sword-and-sorcery magic academy with no science-based esper framework",
+                "alien warrior race identity as the central social category"
+            ],
+            "technology_level": "The world uses modern to near-future urban technology, advanced laboratories, robotics, surveillance systems, and ability research infrastructure.",
+            "power_system": "The central power system is science-framed esper ability development, where students manifest ranked psychic powers through a research-based curriculum.",
+            "common_scenes": [
+                "school campus",
+                "student dormitory",
+                "Academy City street",
+                "shopping district",
+                "research laboratory",
+                "hospital or medical facility",
+                "underground experiment site",
+                "Judgment branch office",
+                "urban bridge or railway area",
+                "nighttime city confrontation",
+                "ability testing facility",
+                "high-tech control room"
+            ]
+        }
+    },
+    {
+        "world_id": "battle_through_the_heavens",
+        "world_name": "Battle Through the Heavens",
+        "setting_summary": "A xuanhuan cultivation world is organized around clans, sects, alchemists, auctions, academies, and martial hierarchies based on Dou Qi. Conflicts commonly involve cultivation advancement, clan rivalry, sect power struggles, rare flames, beast territories, inheritance sites, and revenge-driven martial journeys. The setting combines ancient Chinese-inspired architecture and costume with supernatural combat, alchemy, spiritual beasts, and large-scale energy battles.",
+        "visual_style": {
+            "line_style": "Detailed fantasy donghua-style rendering with clean outlines, semi-realistic digital shading, ornate costume edges, and polished 3D or illustration-like surface detail.",
+            "color_palette": "Rich high-fantasy colors with warm golds, deep reds, jade greens, dark metallic tones, glowing flame effects, misty mountain lighting, and dramatic magical contrast.",
+            "character_proportion": "Characters usually have elegant heroic proportions, slim to athletic bodies, long hair, refined facial features, sharp eyes, and flowing silhouettes shaped by robes, armor, capes, and martial poses.",
+            "common_visual_elements": [
+                "ancient Chinese-inspired robes",
+                "sect or clan uniforms",
+                "long flowing hair",
+                "ornate belts and shoulder pieces",
+                "flame-like Dou Qi effects",
+                "alchemy furnaces and pill bottles",
+                "ancient pavilions and courtyards",
+                "mountain sect landscapes",
+                "auction houses or treasure halls",
+                "spiritual beast companions or enemies",
+                "glowing weapons",
+                "martial hand seals",
+                "energy wings or flight effects",
+                "desert and stone fortress environments",
+                "misty mystical ruins"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "cultivator wearing ancient robe or sect clothing",
+                "Dou Qi aura around body or weapon",
+                "alchemy master with furnace or pill vessel",
+                "rare flame effect surrounding the hands",
+                "sword, spear, ruler-like heavy weapon, or blade",
+                "clan disciple or sect elder identity",
+                "martial hand seal or cultivation stance",
+                "spiritual beast mount or monster opponent",
+                "ancient Chinese-style armor ornaments",
+                "treasure storage ring or jade accessory",
+                "mountain sect background",
+                "desert mercenary outfit",
+                "energy wings or flight aura",
+                "mystic ruin exploration clothing",
+                "long-haired martial fantasy silhouette"
+            ],
+            "unlikely_attributes": [
+                "modern Japanese school uniform",
+                "urban police or security patrol armband",
+                "basketball jersey as main identity",
+                "futuristic mecha pilot suit",
+                "alien scouter and battle armor",
+                "cyberpunk hacker clothing",
+                "laboratory researcher coat as main combat identity",
+                "sports arena equipment",
+                "ordinary office suit in a modern city"
+            ],
+            "forbidden_attributes": [
+                "science-based esper level ranking as the source of powers",
+                "basketball superpower system replacing cultivation",
+                "modern Tokyo curse exorcism society as the main world rule",
+                "space-faring robot cockpit warfare as the central conflict",
+                "strictly realistic high school sports setting with no cultivation",
+                "stand-based psychic avatars as the universal combat system",
+                "time-machine microwave experiment as the central world mechanism"
+            ],
+            "technology_level": "The world is primarily premodern fantasy with cultivation tools, alchemy artifacts, sect infrastructure, and supernatural materials rather than modern industry.",
+            "power_system": "The central power system is Dou Qi cultivation, supported by martial techniques, alchemy, rare heavenly flames, spiritual beasts, and hierarchical advancement.",
+            "common_scenes": [
+                "clan courtyard",
+                "mountain sect hall",
+                "alchemy room",
+                "auction house",
+                "desert battlefield",
+                "ancient ruin",
+                "martial training ground",
+                "forest beast territory",
+                "stone city or fortress",
+                "misty mountain path",
+                "tournament platform",
+                "treasure cave or inheritance site"
+            ]
+        }
+    },
+    {
+        "world_id": "darling_in_the_franxx",
+        "world_name": "DARLING in the FRANXX",
+        "setting_summary": "A dystopian post-apocalyptic society uses child pilots to operate humanoid mecha called FRANXX against giant klaxosaur threats. Human life is organized around plantations, military command structures, artificial child-rearing systems, and tightly controlled pilot pairings. The setting combines adolescent identity drama, bio-mechanical mecha combat, authoritarian science, and ruined natural landscapes.",
+        "visual_style": {
+            "line_style": "Clean modern anime line art with sharp character contours, polished digital finish, smooth facial detail, and dynamic mecha outlines with mechanical and organic curves.",
+            "color_palette": "Soft but high-contrast science-fiction colors, including white uniforms, red and blue pilot accents, cool cockpit lighting, sterile facility tones, dusty wasteland browns, and intense neon combat effects.",
+            "character_proportion": "Human characters usually have slim adolescent proportions, expressive large eyes, stylized hair shapes, and youthful silhouettes, while FRANXX units have exaggerated humanoid mecha proportions with feminine or creature-like design elements.",
+            "common_visual_elements": [
+                "white pilot uniforms",
+                "red or blue suit accents",
+                "FRANXX humanoid mecha",
+                "cockpit interior",
+                "plantation city structures",
+                "sterile laboratory corridors",
+                "klaxosaur monster forms",
+                "ruined wasteland backgrounds",
+                "squad formation scenes",
+                "military control rooms",
+                "helmet or pilot gear",
+                "bio-mechanical armor shapes",
+                "neon weapon trails",
+                "child dormitory interiors",
+                "large-scale mecha battle effects"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "teen pilot wearing white military-style uniform",
+                "male-female paired cockpit role",
+                "humanoid FRANXX mecha companion",
+                "klaxosaur enemy in the background",
+                "plantation military facility setting",
+                "pilot headset or cockpit harness",
+                "bio-mechanical mecha armor",
+                "squad identification uniform",
+                "dystopian child soldier identity",
+                "sterile laboratory subject clothing",
+                "giant lance-like mecha weapon",
+                "ruined post-apocalyptic landscape",
+                "command room screen interface",
+                "futuristic transport or hangar",
+                "emotionally tense adolescent pose"
+            ],
+            "unlikely_attributes": [
+                "ancient cultivation robe",
+                "basketball jersey and court identity",
+                "traditional sorcerer talisman gear",
+                "Dragon Ball-style martial arts gi",
+                "school esper patrol armband",
+                "Victorian vampire costume",
+                "full medieval knight armor",
+                "samurai clan armor",
+                "idol stage outfit"
+            ],
+            "forbidden_attributes": [
+                "Dou Qi cultivation as the main power system",
+                "cursed energy exorcism society as the central world rule",
+                "ki transformation martial arts replacing mecha combat",
+                "ordinary high school sports league as the primary conflict",
+                "stand avatars as the universal combat mechanism",
+                "pure modern slice-of-life city with no dystopian military system",
+                "magic academy with spellcasting replacing FRANXX piloting"
+            ],
+            "technology_level": "The world has advanced dystopian science, giant mecha systems, artificial habitats, military control networks, and bio-engineered enemies.",
+            "power_system": "The central combat mechanism is paired piloting of FRANXX mecha rather than personal magic, cultivation, or psychic rank powers.",
+            "common_scenes": [
+                "FRANXX cockpit",
+                "mecha hangar",
+                "plantation interior",
+                "post-apocalyptic wasteland",
+                "military command room",
+                "child dormitory",
+                "laboratory facility",
+                "training room",
+                "battlefield against klaxosaurs",
+                "sterile corridor",
+                "transport vehicle bay",
+                "ruined natural landscape"
+            ]
+        }
+    },
+    {
+        "world_id": "dragon_ball",
+        "world_name": "Dragon Ball",
+        "setting_summary": "A martial-arts adventure and battle world mixes Earth-like cities, remote training grounds, fantasy creatures, advanced capsule technology, aliens, gods, and planet-scale conflicts. Characters often train, travel, compete in tournaments, search for mystical wish-granting orbs, and fight enemies whose power can threaten cities, planets, or universes. The setting supports both comedic adventure and high-intensity energy-based combat.",
+        "visual_style": {
+            "line_style": "Clear shonen line art with strong readable silhouettes, bold contours, simplified facial features, clean action shapes, and highly legible impact poses.",
+            "color_palette": "Bright and saturated colors dominate, with blue skies, orange and blue clothing, green landscapes, vivid energy auras, high-contrast explosions, and clean daylight adventure lighting.",
+            "character_proportion": "Characters range from compact childlike adventurers to extremely muscular adult fighters, with large spiky hair, expressive eyes, simplified noses, broad shoulders, and iconic exaggerated martial-arts silhouettes.",
+            "common_visual_elements": [
+                "spiky hair silhouettes",
+                "martial arts gi",
+                "colored belts and wristbands",
+                "energy aura surrounding the body",
+                "ki blasts or beam attacks",
+                "rocky wasteland battlefields",
+                "flying combat poses",
+                "capsule technology vehicles",
+                "round Dragon Balls with stars",
+                "alien armor or scouters",
+                "tournament arena",
+                "training weights or gravity rooms",
+                "explosion craters",
+                "fantasy animals or dinosaurs",
+                "bright open landscapes"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "martial artist wearing a gi",
+                "muscular fighter with combat stance",
+                "spiky hair or transformed hair silhouette",
+                "visible ki aura around the body",
+                "hand-fired energy blast",
+                "flying pose during battle",
+                "alien warrior armor",
+                "scouter-like eye device",
+                "capsule vehicle or compact futuristic gadget",
+                "training weights or gravity-training equipment",
+                "tournament fighter identity",
+                "anthropomorphic animal citizen or fantasy creature",
+                "dragon ball orb with star markings",
+                "planetary-scale villain or alien fighter design",
+                "battle-damaged clothing after hand-to-hand combat"
+            ],
+            "unlikely_attributes": [
+                "modern school patrol uniform as the main identity",
+                "paper talisman exorcist equipment",
+                "quiet laboratory test subject clothing",
+                "dark occult curse monster anatomy",
+                "realistic police tactical uniform",
+                "ordinary office worker with no combat role",
+                "highly detailed gothic magic robe",
+                "stealth cyberpunk hacker outfit",
+                "delicate idol stage costume"
+            ],
+            "forbidden_attributes": [
+                "cursed energy and domain expansion as the main power system",
+                "science-based esper level ranking as the source of combat abilities",
+                "grounded slice-of-life school society with no martial arts or adventure structure",
+                "strictly realistic modern military combat with no supernatural energy",
+                "horror curse exorcism framework replacing ki and martial arts",
+                "low-power urban student ability testing as the central conflict",
+                "pure detective mystery world with no fantasy technology, aliens, or energy combat"
+            ],
+            "technology_level": "The world mixes contemporary life with highly advanced capsule technology, alien spacecraft, robots, gravity rooms, and fantasy adventure devices.",
+            "power_system": "The central power system is martial arts training and ki manipulation, including flight, energy blasts, transformations, and escalating battle power.",
+            "common_scenes": [
+                "rocky wasteland battlefield",
+                "martial arts tournament arena",
+                "training ground",
+                "mountain or wilderness area",
+                "Capsule-style city or laboratory",
+                "alien spaceship interior",
+                "gravity training room",
+                "open sky aerial battle",
+                "desert or island adventure location",
+                "destroyed landscape after energy attack",
+                "fantasy village or rural road",
+                "planetary or cosmic battlefield"
+            ]
+        }
+    },
+    {
+        "world_id": "fate",
+        "world_name": "Fate",
+        "setting_summary": "A modern occult fantasy world centers on hidden mage societies, ritual conflicts, heroic spirit summoning, and battles between Masters and Servants. The setting often overlays contemporary cities with ancient mythological identities, magical contracts, noble phantasms, bounded fields, and secret wars conducted away from ordinary society. Characters may look modern, historical, mythic, or armored depending on whether they are mages, civilians, or summoned heroic spirits.",
+        "visual_style": {
+            "line_style": "Polished anime line art with clean outlines, elegant character contouring, refined facial detail, and highly designed costume shapes that remain readable during action.",
+            "color_palette": "Cinematic fantasy colors with deep night blues, gold magical glow, red battle accents, cool moonlight, polished metallic armor, and high-contrast noble phantasm effects.",
+            "character_proportion": "Characters usually have slim to athletic anime proportions, refined faces, expressive eyes, and elegant silhouettes ranging from modern students and mages to armored knights and mythological heroes.",
+            "common_visual_elements": [
+                "mage robes or formal modern clothing",
+                "command seal markings",
+                "summoning circles",
+                "armored heroic spirits",
+                "ornate swords and spears",
+                "gold magical energy",
+                "bounded field barriers",
+                "night city streets",
+                "church or ritual interior",
+                "ancient mythic costume elements",
+                "noble phantasm weapon glow",
+                "flowing capes or cloaks",
+                "formal school uniforms",
+                "magic circuits or glowing sigils",
+                "dramatic moonlit battlefields"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "mage with command seal on the hand",
+                "summoned heroic spirit identity",
+                "ornate sword, spear, bow, or chain weapon",
+                "summoning circle under the character",
+                "modern student Master clothing",
+                "formal mage family outfit",
+                "armored knight or mythological warrior clothing",
+                "glowing magical sigils",
+                "noble phantasm activation effect",
+                "church mediator or ritual priest identity",
+                "bounded field barrier effect",
+                "ancient hero costume in a modern city",
+                "mana-like energy around weapon",
+                "cloak or cape with ceremonial design",
+                "night battle posture with weapon drawn"
+            ],
+            "unlikely_attributes": [
+                "basketball jersey and court role",
+                "school esper patrol armband",
+                "FRANXX cockpit pilot suit",
+                "alien scouter and capsule vehicle identity",
+                "ordinary lab researcher as main combat class",
+                "modern police tactical uniform with no magic elements",
+                "cartoon animal mascot fighter",
+                "post-apocalyptic mecha squad uniform",
+                "sports coach identity"
+            ],
+            "forbidden_attributes": [
+                "science-based esper level ranking as the universal power system",
+                "ki transformation martial arts as the main combat logic",
+                "cursed spirit exorcism society replacing magecraft and Servants",
+                "ordinary competitive basketball league as the central conflict",
+                "paired humanoid mecha piloting as the core power mechanism",
+                "cultivation Dou Qi hierarchy replacing magecraft and heroic spirit summoning",
+                "time-machine microwave experiment as the primary supernatural structure"
+            ],
+            "technology_level": "The surface world is contemporary, while hidden magecraft systems preserve ancient rituals, magical families, spiritual artifacts, and mythological summoning.",
+            "power_system": "The central power system combines magecraft, mana, ritual contracts, command seals, heroic spirit classes, and noble phantasms.",
+            "common_scenes": [
+                "night city battlefield",
+                "summoning chamber",
+                "mage family mansion",
+                "church interior",
+                "school campus",
+                "ritual basement",
+                "bridge or riverside duel",
+                "bounded field space",
+                "ancient-looking throne or temple area",
+                "urban rooftop confrontation",
+                "forest battle site",
+                "moonlit street"
+            ]
+        }
+    },
+    {
+        "world_id": "hunter_x_hunter",
+        "world_name": "Hunter X Hunter",
+        "setting_summary": "A broad adventure world follows licensed Hunters, criminal groups, martial artists, assassins, political factions, and explorers across modern cities, remote wilderness, dangerous exams, and unknown territories. Conflicts involve survival tests, organized crime, treasure hunting, Nen battles, tournaments, succession struggles, and encounters with non-human species. The setting is flexible, but combat and identity are usually grounded in personal skill, Nen specialization, and profession-based adventure.",
+        "visual_style": {
+            "line_style": "Clean shonen line art with expressive faces, readable anatomy, moderate line thickness, and action-focused compositions that shift from bright adventure to darker psychological combat.",
+            "color_palette": "Varied palette ranging from bright greens and yellows in adventure scenes to muted urban tones, dark blues, purples, and heavy shadows in criminal or horror-adjacent arcs.",
+            "character_proportion": "Characters vary from child adventurers to lean adult fighters and monstrous humanoids, usually with readable silhouettes, expressive eyes, practical clothing, and less ornamentation than high-fantasy costume worlds.",
+            "common_visual_elements": [
+                "adventurer clothing",
+                "Hunter license card",
+                "training grounds",
+                "forest and wilderness environments",
+                "urban auction or crime scenes",
+                "arena battle stages",
+                "Nen aura effects",
+                "playing cards or magician-like props",
+                "assassin family clothing",
+                "animal-like or chimera creature features",
+                "ship or travel settings",
+                "professional tools for hunting or tracking",
+                "dark underground rooms",
+                "martial arts poses",
+                "psychological battle expressions"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "licensed Hunter or exam participant identity",
+                "Nen aura surrounding body or object",
+                "specialized weapon linked to personal ability",
+                "adventurer outfit with backpack or practical gear",
+                "assassin-like combat clothing",
+                "playing-card or trick-based combat prop",
+                "martial arts stance",
+                "beast or chimera-ant-like humanoid trait",
+                "professional tracker or explorer equipment",
+                "arena fighter identity",
+                "organized crime member clothing",
+                "ship expedition outfit",
+                "dark psychological battle pose",
+                "simple everyday clothes with hidden combat ability",
+                "training weights or physical conditioning gear"
+            ],
+            "unlikely_attributes": [
+                "giant humanoid mecha pilot suit",
+                "modern Japanese school esper uniform as main power identity",
+                "full ancient cultivation robe with alchemy furnace",
+                "basketball team uniform as central role",
+                "mythological knight armor with command seals",
+                "space alien scouter armor",
+                "pure magical girl costume",
+                "sterile laboratory child-pilot uniform",
+                "formal idol stage clothing"
+            ],
+            "forbidden_attributes": [
+                "cursed energy domain expansion as the core battle system",
+                "science-based esper level ranking as the main society rule",
+                "FRANXX paired mecha piloting as the central combat mechanism",
+                "Dou Qi cultivation hierarchy replacing Nen",
+                "ki transformations and planet-destroying beams as the standard power system",
+                "stand avatars as the universal ability model",
+                "strictly realistic basketball competition as the whole world structure"
+            ],
+            "technology_level": "The world contains modern cities, communications, vehicles, criminal infrastructure, and exploratory technology, while many conflicts happen in wilderness or isolated zones.",
+            "power_system": "The central power system is Nen, where aura is trained and shaped through categories, personal conditions, restrictions, and individualized abilities.",
+            "common_scenes": [
+                "Hunter Exam site",
+                "forest survival area",
+                "battle arena",
+                "urban auction venue",
+                "criminal hideout",
+                "training room",
+                "assassin estate",
+                "ship or expedition setting",
+                "remote island",
+                "underground facility",
+                "wilderness campsite",
+                "dark psychological duel space"
+            ]
+        }
+    },
+    {
+        "world_id": "jojos_bizarre_adventure_stone_ocean",
+        "world_name": "JoJo's Bizarre Adventure: Stone Ocean",
+        "setting_summary": "A stylized supernatural prison story is set largely around a Florida correctional facility, where Stand users fight through visually eccentric abilities, conspiracies, and fate-driven conflicts. The world combines contemporary prison life, fashion-forward character design, surreal psychic avatars, body-horror effects, and highly theatrical battles. Most conflicts revolve around Stand abilities with specific rules, environmental traps, and strategic power interactions.",
+        "visual_style": {
+            "line_style": "Highly stylized bold line art with strong contour weight, angular anatomy, dramatic hatching, graphic facial shadows, fashion illustration influence, and exaggerated pose composition.",
+            "color_palette": "High-contrast and experimental colors with saturated greens, purples, blues, pinks, dramatic rim lighting, unnatural shadows, and frequent palette shifts for psychological or supernatural intensity.",
+            "character_proportion": "Characters often have elongated muscular proportions, sharp facial planes, defined lips, angular eyes, fashion-model poses, and distinctive silhouettes built from clothing patterns, straps, symbols, and accessories.",
+            "common_visual_elements": [
+                "prison uniforms with customized fashion details",
+                "bold patterned clothing",
+                "Stand avatars behind or beside users",
+                "string-like supernatural effects",
+                "dramatic hand poses",
+                "angular muscular anatomy",
+                "heavy facial shadows",
+                "Florida prison corridors",
+                "surreal symbolic backgrounds",
+                "body distortion or transformation effects",
+                "high-fashion accessories",
+                "graphic sound effect composition",
+                "green and purple color contrasts",
+                "bars, cells, and prison yards",
+                "rule-based psychic combat effects"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "Stand user with visible humanoid psychic avatar",
+                "customized prison uniform",
+                "string-based ability effect",
+                "fashion-forward outfit with straps or symbols",
+                "muscular elongated combat pose",
+                "dramatic hand gesture",
+                "surreal psychic attack effect",
+                "prison inmate identity",
+                "guard or prison staff environment",
+                "body-horror transformation caused by ability",
+                "rule-based supernatural trap",
+                "highly stylized facial shadow",
+                "bold patterned clothing",
+                "cell block or prison yard background",
+                "close-range strategic confrontation"
+            ],
+            "unlikely_attributes": [
+                "ancient Chinese cultivation robe",
+                "white mecha pilot uniform",
+                "basketball jersey and court shoes",
+                "Japanese school esper armband",
+                "Dragon Ball martial arts gi",
+                "traditional sorcerer talisman outfit",
+                "full medieval knight armor",
+                "sterile laboratory researcher coat",
+                "cute idol costume"
+            ],
+            "forbidden_attributes": [
+                "Nen category training as the core power system",
+                "ki transformation and flying energy-beam combat as the central system",
+                "science-based esper ranking as the main social order",
+                "FRANXX mecha piloting as the primary combat mechanism",
+                "Dou Qi cultivation and alchemy hierarchy as the world structure",
+                "ordinary basketball competition replacing supernatural prison conflict",
+                "cursed spirit exorcism framework replacing Stand rules"
+            ],
+            "technology_level": "The surface setting is contemporary, especially prison and urban infrastructure, with supernatural Stand abilities operating outside normal science.",
+            "power_system": "The central power system is Stands, invisible or visible psychic manifestations with individualized rules, ranges, weaknesses, and ability conditions.",
+            "common_scenes": [
+                "prison cell block",
+                "prison yard",
+                "visitation room",
+                "corridor confrontation",
+                "medical ward",
+                "chapel or institutional room",
+                "swamp or outdoor prison perimeter",
+                "surreal Stand battle space",
+                "guard station",
+                "laundry or work area",
+                "night prison scene",
+                "confined strategic battlefield"
+            ]
+        }
+    },
+    {
+        "world_id": "jujutsu_kaisen",
+        "world_name": "Jujutsu Kaisen",
+        "setting_summary": "A contemporary supernatural society exists beneath ordinary modern Japan, where trained sorcerers fight curses born from negative human emotions. Conflicts often center on exorcism missions, cursed objects, inherited techniques, school-based sorcerer training, and violent battles against intelligent cursed spirits. The world combines modern urban life with occult rituals, grotesque monsters, and strict rules governing cursed energy.",
+        "visual_style": {
+            "line_style": "Bold and angular shonen line art with rougher ink texture, strong contour emphasis, expressive facial stress lines, and dynamic sketch-like impact during combat.",
+            "color_palette": "Often uses muted urban tones, dark shadows, high-contrast battle lighting, deep blues, blacks, reds, and sickly supernatural colors for cursed energy and horror atmosphere.",
+            "character_proportion": "Characters tend to have athletic teenage or adult proportions, sharper facial structures, intense eyes, lean combat-ready silhouettes, and more grounded anatomy than highly decorative fantasy anime.",
+            "common_visual_elements": [
+                "dark school uniforms",
+                "modern city streets",
+                "abandoned buildings",
+                "cursed talismans and paper charms",
+                "grotesque cursed spirits",
+                "black and purple cursed energy effects",
+                "blood and injury marks",
+                "hand signs or ritual gestures",
+                "barrier-like enclosed spaces",
+                "traditional Japanese occult symbols",
+                "training school interiors",
+                "weapons wrapped in cloth",
+                "close-range martial arts poses",
+                "distorted monster anatomy",
+                "dramatic shadow-heavy lighting"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "jujutsu sorcerer student uniform",
+                "modern exorcist identity",
+                "cursed energy aura around the body or weapon",
+                "grotesque curse-like monster opponent",
+                "paper talisman or sealing charm",
+                "close-range martial arts fighting stance",
+                "cursed tool such as blade, hammer, spear, or chained weapon",
+                "ritual hand sign or technique activation pose",
+                "bandaged weapon case or wrapped cursed object",
+                "urban occult investigation outfit",
+                "blood-stained battle damage",
+                "barrier or domain-like visual space",
+                "traditional Japanese shrine or occult background",
+                "black uniform with high collar",
+                "supernatural eye or facial mark caused by curse influence"
+            ],
+            "unlikely_attributes": [
+                "bright magical girl transformation costume",
+                "clean futuristic robot armor",
+                "school esper ability testing device",
+                "cartoonish alien battle suit",
+                "giant golden energy aura as a standard form",
+                "full medieval plate armor",
+                "spacecraft pilot uniform",
+                "friendly mascot monster as the main companion",
+                "pastel slice-of-life idol costume"
+            ],
+            "forbidden_attributes": [
+                "science-based esper ranking system as the source of all powers",
+                "Dragon Ball style ki race transformations as the core power logic",
+                "purely technological mecha combat replacing cursed energy",
+                "fantasy mana system with elves, dwarves, and medieval guilds as the main society",
+                "ordinary sports tournament world with no supernatural curse system",
+                "laser guns and starship warfare as the primary conflict structure",
+                "curses portrayed as harmless collectible pets in normal society"
+            ],
+            "technology_level": "The everyday world is contemporary Japan with phones, schools, cars, hospitals, and urban infrastructure, while sorcerer society relies more on occult tools than futuristic technology.",
+            "power_system": "The central power system is cursed energy, cursed techniques, cursed tools, barriers, and domain-like spaces derived from negative emotions and inherited or trained abilities.",
+            "common_scenes": [
+                "urban alley or street at night",
+                "abandoned school or building",
+                "jujutsu training ground",
+                "occult classroom",
+                "shrine or temple area",
+                "subway station",
+                "rooftop confrontation",
+                "forest mission site",
+                "barrier-enclosed battlefield",
+                "curse-infested interior space",
+                "school dormitory",
+                "ruined battle environment"
+            ]
+        }
+    },
+    {
+        "world_id": "kurokos_basketball",
+        "world_name": "Kuroko's Basketball",
+        "setting_summary": "A contemporary high school sports world centers on competitive basketball teams, training, tournaments, rival schools, and exceptional but human athletic techniques. Conflicts are structured through matches, team chemistry, coaching strategies, personal growth, and rivalries between elite players. The setting remains grounded in modern Japanese school life and sports facilities, with visual exaggeration used to dramatize skill and perception.",
+        "visual_style": {
+            "line_style": "Clean sports anime line art with sharp facial features, medium outlines, clear muscle and motion lines, and dynamic court compositions emphasizing speed and impact.",
+            "color_palette": "Bright indoor gym lighting, school color uniforms, polished wooden court tones, high-contrast sweat and shadow effects, and stylized blue, red, yellow, or purple auras used as visual metaphor for athletic intensity.",
+            "character_proportion": "Characters usually have tall lean athletic teenage proportions, long limbs, sharp eyes, defined but not bodybuilder-level musculature, and silhouettes shaped by jerseys, shorts, and basketball motion.",
+            "common_visual_elements": [
+                "basketball jerseys",
+                "team numbers on uniforms",
+                "indoor basketball courts",
+                "wooden gym floors",
+                "basketball shoes",
+                "sweat and motion streaks",
+                "jump shots and dunk poses",
+                "school team benches",
+                "scoreboards",
+                "training drills",
+                "sports bags and towels",
+                "rival school uniforms",
+                "dramatic eye highlights",
+                "visual aura for sports focus",
+                "court lines and hoops"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "high school basketball player identity",
+                "team jersey with number",
+                "basketball shoes and shorts",
+                "basketball held or dribbled by character",
+                "jump shot, dunk, pass, or defensive stance",
+                "school team warm-up jacket",
+                "coach or team manager role",
+                "indoor gymnasium background",
+                "scoreboard or tournament bracket",
+                "sweat and sports fatigue marks",
+                "rival school team uniform",
+                "training camp clothing",
+                "visual aura representing athletic focus",
+                "bench player or substitute identity",
+                "court-based competitive pose"
+            ],
+            "unlikely_attributes": [
+                "sword-wielding fantasy knight",
+                "cursed spirit monster companion",
+                "mecha pilot suit",
+                "ancient cultivator robe",
+                "alien battle armor with scouter",
+                "school esper electricity effect",
+                "Stand avatar beside the character",
+                "mage command seal and summoning circle",
+                "post-apocalyptic military uniform"
+            ],
+            "forbidden_attributes": [
+                "actual supernatural energy blasts used as legal sports moves",
+                "cursed energy exorcism as the central conflict",
+                "ki transformation and flying combat during matches",
+                "giant mecha battle replacing basketball competition",
+                "Dou Qi cultivation hierarchy as the reason for athletic skill",
+                "Stand avatars physically attacking opponents during games",
+                "time travel mechanics as the main sports rule"
+            ],
+            "technology_level": "The world is contemporary and grounded, using normal school, sports, media, and transportation technology.",
+            "power_system": "There is no literal supernatural power system; exceptional abilities are stylized basketball skills, perception, strategy, speed, precision, and teamwork.",
+            "common_scenes": [
+                "indoor basketball court",
+                "high school gym",
+                "locker room",
+                "team bench",
+                "training camp",
+                "school classroom",
+                "tournament venue",
+                "outdoor practice court",
+                "sports equipment room",
+                "rival school gym",
+                "halftime meeting area",
+                "post-match hallway"
+            ]
+        }
+    },
+    {
+        "world_id": "steins_gate",
+        "world_name": "Steins;Gate",
+        "setting_summary": "A contemporary science-fiction thriller unfolds around a small Akihabara laboratory, amateur experiments, conspiracy pressure, and the consequences of manipulating time. The world is grounded in everyday urban life, otaku culture, consumer electronics, internet communication, and improvised laboratory devices. Conflict comes from time travel mechanics, altered world lines, memory persistence, surveillance, and institutional threats rather than open magical combat.",
+        "visual_style": {
+            "line_style": "Modern visual-novel-influenced anime line art with fine outlines, restrained facial detail, soft but slightly serious expressions, and grounded clothing design.",
+            "color_palette": "Muted urban colors with subdued browns, grays, whites, and warm indoor lighting, often contrasted by monitor glow, summer daylight, and tense low-saturation thriller atmosphere.",
+            "character_proportion": "Characters usually have slim young-adult or late-teen proportions, relatively grounded silhouettes, expressive eyes, casual urban clothing, and less combat-oriented anatomy than battle shonen worlds.",
+            "common_visual_elements": [
+                "Akihabara street scenery",
+                "small apartment laboratory",
+                "computer monitors",
+                "old mobile phones",
+                "microwave-like experiment device",
+                "lab coats",
+                "casual urban clothing",
+                "electronic components and wires",
+                "CRT screens or digital displays",
+                "maid cafe or otaku culture background",
+                "message text interfaces",
+                "summer city lighting",
+                "conspiracy surveillance mood",
+                "whiteboard notes",
+                "crowded urban sidewalks"
+            ]
+        },
+        "semantic_rules": {
+            "allowed_attributes": [
+                "young adult researcher wearing lab coat",
+                "casual Akihabara streetwear",
+                "computer terminal or monitor nearby",
+                "old mobile phone used as key device",
+                "small improvised laboratory setting",
+                "electronic wires and circuit components",
+                "microwave-like experimental machine",
+                "text message or email interface",
+                "otaku culture accessory",
+                "maid cafe staff outfit",
+                "conspiracy agent or suited pursuer",
+                "tired or tense thriller expression",
+                "urban apartment interior",
+                "whiteboard with experiment notes",
+                "time experiment observer identity"
+            ],
+            "unlikely_attributes": [
+                "martial arts gi with ki aura",
+                "basketball jersey as central role",
+                "cursed spirit monster body",
+                "ancient cultivation robe",
+                "armored heroic spirit with magic weapon",
+                "giant mecha pilot suit",
+                "school esper electric combat pose",
+                "Stand avatar companion",
+                "alien warrior armor"
+            ],
+            "forbidden_attributes": [
+                "literal magic spellcasting as the central mechanism",
+                "ki-based flying combat as the main conflict",
+                "cursed energy exorcism society as the world rule",
+                "Dou Qi cultivation and alchemy as the power structure",
+                "giant mecha warfare replacing time-travel thriller mechanics",
+                "basketball tournament rules as the central narrative structure",
+                "Stand battles as the universal supernatural system"
+            ],
+            "technology_level": "The world is contemporary, using consumer electronics, computers, mobile phones, improvised lab devices, internet systems, and hidden institutional technology.",
+            "power_system": "There is no combat power system; the central mechanism is science-fiction time manipulation through devices, messages, world lines, and memory continuity.",
+            "common_scenes": [
+                "Akihabara street",
+                "Future Gadget Laboratory interior",
+                "computer desk",
+                "electronics shop",
+                "maid cafe",
+                "apartment room",
+                "train station or city street",
+                "rooftop or urban exterior",
+                "conference or lecture room",
+                "dim room with monitor glow",
+                "small kitchen-like lab corner",
+                "surveillance-heavy urban scene"
+            ]
+        }
+    }
+]

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Per-query final decisions for Method 06.}
+\label{tab:per-query-results}
+\begin{tabular}{llllllllll}
+\toprule
+query\_id & target/reference world & case type & expected final decision & WorldDiffSim Top-5 target? & 06 pre-threshold top1 & 06 final decision & target-world VLM judgment & correct? & analysis \\
+\midrule
+t1 & hunter\_x\_hunter & compatible & hunter\_x\_hunter & yes & hunter\_x\_hunter / 0.9000 & hunter\_x\_hunter & compatible (style=0.9500, semantic=0.9000, score=0.9000) & yes & compatible world selected \\
+t2 & darling\_in\_the\_franxx & compatible & darling\_in\_the\_franxx & yes & darling\_in\_the\_franxx / 0.7500 & darling\_in\_the\_franxx & partially\_compatible (style=0.8500, semantic=0.6500, score=0.7500) & yes & compatible world selected \\
+t3 & darling\_in\_the\_franxx & compatible & darling\_in\_the\_franxx & yes & darling\_in\_the\_franxx / 0.8500 & darling\_in\_the\_franxx & compatible (style=0.8500, semantic=0.8500, score=0.8500) & yes & compatible world selected \\
+t4 & dragon\_ball & style\_mismatch & unknown & yes & dragon\_ball / 0.9500 & dragon\_ball & compatible (style=0.9500, semantic=0.9500, score=0.9500) & no & style\_mismatch not rejected \\
+t5 & jujutsu\_kaisen & attribute\_mismatch & unknown & yes & jujutsu\_kaisen / 0.8600 & jujutsu\_kaisen & compatible (style=0.8500, semantic=0.8800, score=0.8600) & no & attribute\_mismatch not rejected \\
+t6 & steins\_gate & scene\_mismatch & unknown & yes & hunter\_x\_hunter / 0.4500 & hunter\_x\_hunter & incompatible (style=0.6500, semantic=0.3500, score=0.3500) & no & scene\_mismatch not rejected \\
+t7 & kurokos\_basketball & rule\_mismatch & unknown & yes & kurokos\_basketball / 0.3500 & unknown & incompatible (style=0.6500, semantic=0.2500, score=0.3500) & yes & rule\_mismatch rejected \\
+t8 & unknown & open\_world & unknown & N/A & dragon\_ball / 0.3500 & unknown & N/A & yes & open-world rejected \\
+t9 & unknown & open\_world & unknown & N/A & a\_certain\_scientific\_railgun / 0.3500 & unknown & N/A & yes & open-world rejected \\
+t10 & unknown & open\_world & unknown & N/A & steins\_gate / 0.3500 & unknown & N/A & yes & open-world rejected \\
+\bottomrule
+\end{tabular}
+\end{table}

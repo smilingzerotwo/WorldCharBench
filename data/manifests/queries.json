@@ -1,0 +1,146 @@
+[
+  {
+    "character_id": "t1",
+    "query_id": "t1",
+    "character_name": "Gon Freecss",
+    "gt_world_id": "hunter_x_hunter",
+    "target_world_id": "hunter_x_hunter",
+    "gt_label": "compatible",
+    "mismatch_type": "none",
+    "image_paths": [
+      "data/queries/t1/image-01.jpg",
+      "data/queries/t1/image-02.png",
+      "data/queries/t1/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t2",
+    "query_id": "t2",
+    "character_name": "Zero Two",
+    "gt_world_id": "darling_in_the_franxx",
+    "target_world_id": "darling_in_the_franxx",
+    "gt_label": "compatible",
+    "mismatch_type": "none",
+    "image_paths": [
+      "data/queries/t2/image-01.jpg",
+      "data/queries/t2/image-02.png",
+      "data/queries/t2/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t3",
+    "query_id": "t3",
+    "character_name": "Generated Franxx-compatible character",
+    "gt_world_id": "darling_in_the_franxx",
+    "target_world_id": "darling_in_the_franxx",
+    "gt_label": "compatible",
+    "mismatch_type": "none",
+    "image_paths": [
+      "data/queries/t3/image-01.png",
+      "data/queries/t3/image-02.png",
+      "data/queries/t3/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t4",
+    "query_id": "t4",
+    "character_name": "Dragon Ball style-mismatch candidate",
+    "gt_world_id": "dragon_ball",
+    "target_world_id": "dragon_ball",
+    "gt_label": "incompatible",
+    "mismatch_type": "style_mismatch",
+    "image_paths": [
+      "data/queries/t4/image-01.png",
+      "data/queries/t4/image-02.png",
+      "data/queries/t4/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t5",
+    "query_id": "t5",
+    "character_name": "Jujutsu Kaisen attribute-mismatch candidate",
+    "gt_world_id": "jujutsu_kaisen",
+    "acceptable_world_ids": [
+      "jujutsu_kaisen",
+      "fate"
+    ],
+    "target_world_id": "jujutsu_kaisen",
+    "gt_label": "incompatible",
+    "mismatch_type": "attribute_mismatch",
+    "image_paths": [
+      "data/queries/t5/image-01.png",
+      "data/queries/t5/image-02.png",
+      "data/queries/t5/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t6",
+    "query_id": "t6",
+    "character_name": "Steins Gate scene-mismatch candidate",
+    "gt_world_id": "steins_gate",
+    "target_world_id": "steins_gate",
+    "gt_label": "incompatible",
+    "mismatch_type": "scene_mismatch",
+    "image_paths": [
+      "data/queries/t6/image-01.png",
+      "data/queries/t6/image-02.png",
+      "data/queries/t6/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t7",
+    "query_id": "t7",
+    "character_name": "Kuroko's Basketball rule-mismatch candidate",
+    "gt_world_id": "kurokos_basketball",
+    "target_world_id": "kurokos_basketball",
+    "gt_label": "incompatible",
+    "mismatch_type": "rule_mismatch",
+    "image_paths": [
+      "data/queries/t7/image-01.png",
+      "data/queries/t7/image-02.png",
+      "data/queries/t7/image-03.png"
+    ]
+  },
+  {
+    "character_id": "t8",
+    "query_id": "t8",
+    "character_name": "Unknown-world candidate 8",
+    "gt_world_id": "unknown",
+    "target_world_id": "unknown",
+    "gt_label": "unknown",
+    "mismatch_type": "open_world",
+    "image_paths": [
+      "data/queries/t8/image-01.jpg",
+      "data/queries/t8/image-02.jpg",
+      "data/queries/t8/image-03.jpg"
+    ]
+  },
+  {
+    "character_id": "t9",
+    "query_id": "t9",
+    "character_name": "Unknown-world candidate 9",
+    "gt_world_id": "unknown",
+    "target_world_id": "unknown",
+    "gt_label": "unknown",
+    "mismatch_type": "open_world",
+    "image_paths": [
+      "data/queries/t9/image-01.jpg",
+      "data/queries/t9/image-02.jpg",
+      "data/queries/t9/image-03.jpg"
+    ]
+  },
+  {
+    "character_id": "t10",
+    "query_id": "t10",
+    "character_name": "Unknown-world candidate 10",
+    "gt_world_id": "unknown",
+    "target_world_id": "unknown",
+    "gt_label": "unknown",
+    "mismatch_type": "open_world",
+    "image_paths": [
+      "data/queries/t10/image-01.jpg",
+      "data/queries/t10/image-02.jpg",
+      "data/queries/t10/image-03.jpg"
+    ]
+  }
+]

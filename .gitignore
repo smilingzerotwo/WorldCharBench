@@ -1,0 +1,58 @@
+.vscode
+__pycache__
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.venv*/
+.conda/
+.uv-cache*/
+outputs/
+cache/
+vis
+*.out
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.pyc
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+models
+pretrained_models
+results
+image_copy.py
+
+# Local experiment/runtime artifacts
+tmp_pdf*/
+tmp_*/
+tmp_pdf_review_text.txt
+_pdf_extract_*.txt
+pdf_method_excerpts.txt
+*.log
+*.dmp
+
+# Large external repos / local copies
+IPref_repo/
+Sref_repo/
+IPworld/
+
+# Dataset images are kept local. Keep manifests/docs for reproducibility.
+data/**
+!data/
+!data/README.md
+!data/manifests/
+!data/manifests/*.json
+!data/manifests/*.csv
+
+# Generated manuscript/export files
+*.pdf
+*.docx
+*.pptx
+
+# Local thesis/export folders with spaces or rendered artifacts
+WorldCharBench A Benchmark for Visual Compatibility of AIGC Characters in Anime and Manga Worlds/
+From South West University AND studying a Master of Artificial Intelligence SWU MAI Research Submission - 355865232 */

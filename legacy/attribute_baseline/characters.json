@@ -1,0 +1,41 @@
+[
+  {
+    "sample_id": "s001",
+    "world_id": "w_magic",
+    "character_description": "一名来自魔法学院的年轻女法师，穿长袍和斗篷，手持法杖，腰间挂着炼金瓶，背景是古堡与森林。",
+    "reference_image_paths": [
+      "D:/DiffSim-main/Sref_repo/Sref/001/01.png",
+      "D:/DiffSim-main/Sref_repo/Sref/001/02.png",
+      "D:/DiffSim-main/Sref_repo/Sref/001/03.png",
+      "D:/DiffSim-main/Sref_repo/Sref/001/04.png"
+    ],
+    "query_image_path": "D:/DiffSim-main/Sref_repo/Sref/001/03.png",
+    "expected_label": "符合世界观"
+  },
+  {
+    "sample_id": "s002",
+    "world_id": "w_magic",
+    "character_description": "角色穿机能战术服，手持突击步枪，佩戴赛博芯片，背景是霓虹都市高架桥。",
+    "reference_image_paths": [
+      "D:/DiffSim-main/Sref_repo/Sref/002/01.png",
+      "D:/DiffSim-main/Sref_repo/Sref/002/02.png",
+      "D:/DiffSim-main/Sref_repo/Sref/002/03.png",
+      "D:/DiffSim-main/Sref_repo/Sref/002/04.png"
+    ],
+    "query_image_path": "D:/DiffSim-main/Sref_repo/Sref/002/03.png",
+    "expected_label": "不符合世界观"
+  },
+  {
+    "sample_id": "s003",
+    "world_id": "w_scifi",
+    "character_description": "星舰安保队员，穿外骨骼机能服，配能量步枪和电子瞳，背景是轨道空间站。",
+    "reference_image_paths": [
+      "D:/DiffSim-main/Sref_repo/Sref/003/01.png",
+      "D:/DiffSim-main/Sref_repo/Sref/003/02.png",
+      "D:/DiffSim-main/Sref_repo/Sref/003/03.png",
+      "D:/DiffSim-main/Sref_repo/Sref/003/04.png"
+    ],
+    "query_image_path": "D:/DiffSim-main/Sref_repo/Sref/003/02.png",
+    "expected_label": "符合世界观"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "sample_id": "demo_magic_01",
+    "world_id": "w_magic",
+    "character_description": "年轻女法师穿着长袍和斗篷，手持法杖与魔导书，腰间挂着护符，站在古堡前的森林边。",
+    "expected_attribute_trend": "high",
+    "expected_world_rule_trend": "high"
+  },
+  {
+    "sample_id": "demo_magic_02",
+    "world_id": "w_magic",
+    "character_description": "角色穿着战术服，背着突击步枪和手雷，站在霓虹都市的高架桥下。",
+    "expected_attribute_trend": "low",
+    "expected_world_rule_trend": "low"
+  },
+  {
+    "sample_id": "demo_scifi_01",
+    "world_id": "w_scifi",
+    "character_description": "星际安保队员身穿外骨骼和机能服，手持能量步枪，左臂是机械臂，背景是轨道空间站。",
+    "expected_attribute_trend": "high",
+    "expected_world_rule_trend": "high"
+  },
+  {
+    "sample_id": "demo_school_01",
+    "world_id": "w_school",
+    "character_description": "女高中生穿着校服和发卡，背着书包，放学后站在教室门口，远处能看到神社鸟居。",
+    "expected_attribute_trend": "high",
+    "expected_world_rule_trend": "high"
+  },
+  {
+    "sample_id": "demo_school_02",
+    "world_id": "w_school",
+    "character_description": "长着尖耳和尾巴的少年穿着铠甲，手持双锤，背景是古堡大厅。",
+    "expected_attribute_trend": "low",
+    "expected_world_rule_trend": "low"
+  }
+]

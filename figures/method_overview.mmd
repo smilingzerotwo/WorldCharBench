@@ -1,0 +1,12 @@
+flowchart TB
+    Q["Query images + candidate worlds"]
+    Q --> A["01 WorldDiffSim style-only ranking"]
+    Q --> B["02 VLM joint multi-image judge"]
+    Q --> C["03 VLM decomposed multi-image judge"]
+    A --> D["04 Fusion with decomposed semantic score"]
+    C --> D
+    A --> E["08 Top-5 rerank with decomposed VLM score"]
+    C --> E
+    A --> F["06 Top-5 rerank with joint VLM score"]
+    B --> F
+    F --> G["Main corrected decision or unknown rejection"]

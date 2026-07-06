@@ -1,0 +1,7 @@
+{
+  "style_weight": 0.4,
+  "attribute_weight": 0.3,
+  "world_rule_weight": 0.3,
+  "final_threshold": 0.7,
+  "topk_for_style": 5
+}

@@ -1,0 +1,7 @@
+flowchart LR
+    A["Query images"] --> C["Diffusion feature extraction"]
+    B["World reference images"] --> C
+    C --> D["Pairwise style similarity"]
+    D --> E["Top-k aggregation"]
+    E --> F["World style score"]
+    F --> G["Candidate ranking"]

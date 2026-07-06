@@ -1,0 +1,223 @@
+{
+  "slots": {
+    "weapon": [
+      {
+        "term": "sword",
+        "category": "ancient_melee",
+        "synonyms": ["longsword", "blade", "broadsword", "剑", "长剑", "佩剑"]
+      },
+      {
+        "term": "spear",
+        "category": "ancient_melee",
+        "synonyms": ["lance", "pike", "长枪", "矛"]
+      },
+      {
+        "term": "bow",
+        "category": "ancient_ranged",
+        "synonyms": ["longbow", "shortbow", "弓", "弓箭"]
+      },
+      {
+        "term": "dual hammers",
+        "category": "ancient_melee",
+        "synonyms": ["double hammers", "warhammer", "双锤", "战锤"]
+      },
+      {
+        "term": "staff",
+        "category": "magic_artifact",
+        "synonyms": ["magic staff", "wand", "法杖", "魔杖"]
+      },
+      {
+        "term": "spellbook",
+        "category": "magic_artifact",
+        "synonyms": ["grimoire", "魔导书", "法术书"]
+      },
+      {
+        "term": "rifle",
+        "category": "modern_firearm",
+        "synonyms": ["assault rifle", "gun", "枪", "步枪", "突击步枪"]
+      },
+      {
+        "term": "pistol",
+        "category": "modern_firearm",
+        "synonyms": ["handgun", "手枪"]
+      },
+      {
+        "term": "grenade",
+        "category": "explosive",
+        "synonyms": ["bomb", "手雷", "炸弹"]
+      },
+      {
+        "term": "energy rifle",
+        "category": "high_tech_weapon",
+        "synonyms": ["laser rifle", "plasma rifle", "能量步枪", "激光步枪"]
+      }
+    ],
+    "clothing": [
+      {
+        "term": "robe",
+        "category": "robe_like",
+        "synonyms": ["long robe", "cloak robe", "长袍", "法袍"]
+      },
+      {
+        "term": "cloak",
+        "category": "robe_like",
+        "synonyms": ["cape", "斗篷", "披风"]
+      },
+      {
+        "term": "armor",
+        "category": "ancient_armor",
+        "synonyms": ["plate armor", "mail armor", "铠甲", "盔甲"]
+      },
+      {
+        "term": "kimono",
+        "category": "traditional_wear",
+        "synonyms": ["和服", "巫女服"]
+      },
+      {
+        "term": "school uniform",
+        "category": "school_uniform",
+        "synonyms": ["制服", "校服", "blazer uniform"]
+      },
+      {
+        "term": "tactical suit",
+        "category": "modern_tactical",
+        "synonyms": ["combat suit", "战术服", "作战服"]
+      },
+      {
+        "term": "exo suit",
+        "category": "high_tech_gear",
+        "synonyms": ["powered armor", "外骨骼", "机能服"]
+      }
+    ],
+    "material": [
+      {
+        "term": "leather",
+        "category": "organic_material",
+        "synonyms": ["皮革", "皮质"]
+      },
+      {
+        "term": "wood",
+        "category": "organic_material",
+        "synonyms": ["木制", "木质"]
+      },
+      {
+        "term": "steel",
+        "category": "metal_armor_material",
+        "synonyms": ["iron", "metal", "钢", "金属"]
+      },
+      {
+        "term": "cloth",
+        "category": "fabric_material",
+        "synonyms": ["fabric", "linen", "布料", "布制"]
+      },
+      {
+        "term": "carbon fiber",
+        "category": "high_tech_material",
+        "synonyms": ["nano fiber", "碳纤维", "纳米纤维"]
+      }
+    ],
+    "race_features": [
+      {
+        "term": "pointed ears",
+        "category": "fantasy_race_feature",
+        "synonyms": ["elf ears", "尖耳", "精灵耳"]
+      },
+      {
+        "term": "horns",
+        "category": "demonic_feature",
+        "synonyms": ["角", "恶魔角"]
+      },
+      {
+        "term": "tail",
+        "category": "beast_feature",
+        "synonyms": ["尾巴", "兽尾"]
+      },
+      {
+        "term": "mechanical arm",
+        "category": "cybernetic_modification",
+        "synonyms": ["prosthetic arm", "robot arm", "机械臂", "义肢"]
+      }
+    ],
+    "profession_symbols": [
+      {
+        "term": "spellbook",
+        "category": "magical_symbol",
+        "synonyms": ["grimoire", "魔导书", "法术书"]
+      },
+      {
+        "term": "badge",
+        "category": "institutional_symbol",
+        "synonyms": ["emblem", "徽章", "校徽"]
+      },
+      {
+        "term": "terminal",
+        "category": "high_tech_tool",
+        "synonyms": ["tablet", "hologram panel", "终端", "全息面板"]
+      },
+      {
+        "term": "school bag",
+        "category": "school_symbol",
+        "synonyms": ["书包", "student bag"]
+      }
+    ],
+    "decoration": [
+      {
+        "term": "amulet",
+        "category": "magical_accessory",
+        "synonyms": ["charm", "护符", "吊坠"]
+      },
+      {
+        "term": "hairpin",
+        "category": "traditional_accessory",
+        "synonyms": ["发簪", "发卡"]
+      },
+      {
+        "term": "neon visor",
+        "category": "cyberpunk_accessory",
+        "synonyms": ["visor", "发光面罩", "电子目镜"]
+      }
+    ],
+    "background_elements": [
+      {
+        "term": "castle",
+        "category": "castle_architecture",
+        "synonyms": ["fortress", "古堡", "城堡"]
+      },
+      {
+        "term": "forest",
+        "category": "forest_wilds",
+        "synonyms": ["woods", "森林", "林地"]
+      },
+      {
+        "term": "shrine",
+        "category": "shrine_ground",
+        "synonyms": ["temple gate", "神社", "鸟居"]
+      },
+      {
+        "term": "neon city",
+        "category": "neon_cityscape",
+        "synonyms": ["cyber city", "霓虹都市", "赛博都市"]
+      },
+      {
+        "term": "space station",
+        "category": "space_station",
+        "synonyms": ["orbital station", "空间站", "轨道站"]
+      },
+      {
+        "term": "classroom",
+        "category": "school_campus",
+        "synonyms": ["school hall", "教室", "校园", "操场"]
+      }
+    ]
+  },
+  "rule_tag_keywords": {
+    "fantasy": ["magic", "wizard", "sorcerer", "魔法", "法师", "咒语"],
+    "medieval": ["castle", "kingdom", "armor", "中世纪", "古堡", "铠甲"],
+    "magic": ["spellbook", "staff", "魔导书", "法杖", "炼金"],
+    "cyberpunk": ["neon", "cyber", "augment", "霓虹", "赛博", "义体"],
+    "sci_fi": ["space station", "ai", "laser", "space", "太空", "星际", "空间站", "人工智能", "激光"],
+    "tactical_modern": ["rifle", "tactical suit", "assault", "步枪", "战术服", "突击"],
+    "school_life": ["school uniform", "classroom", "club", "校服", "教室", "社团"],
+    "japanese_traditional": ["kimono", "shrine", "和服", "神社"]
+  }
+}
