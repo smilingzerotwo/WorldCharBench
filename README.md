@@ -1,98 +1,242 @@
+# WorldCharBench
 
-<p align="center">
+WorldCharBench is a benchmark project for evaluating whether an AIGC-generated
+anime character is compatible with a candidate anime or manga world.
 
-  <h2 align="center">DiffSim: Taming Diffusion Models for Evaluating Visual Similarity</h2>
-  <p align="center">
-    <a href="https://scholar.google.com/citations?user=L2YS0jgAAAAJ&hl=en"><strong>Yiren Song</strong></a>
-    ·
-    <a href="https://scholar.google.com/citations?user=dAEHm8AAAAAJ&hl=en"><strong>Xiaokang Liu</strong></a>
-    ·
-    <a href="https://sites.google.com/view/showlab"><strong>Mike Zheng Shou</strong></a>
-    <br>
-    <br>
-        <a href="https://arxiv.org/abs/2412.14580"><img src='https://img.shields.io/badge/arXiv-AntiReference' alt='PDF - todo'></a>
-        <!-- <a href='https://showlab.github.io/magicanimate'><img src='https://img.shields.io/badge/Project_Page-AntiReference' alt='Project Page - todo'></a> -->
-        <!-- <a href='https://huggingface.co/spaces/zcxu-eric/magicanimate'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue'></a> -->
-    <br>
-    <b>National University of Singapore</b>
-  </p>
-  
-  <table align="center">
-    <tr>
-    <td>
-      <img src="assets/teaser.png" alt='teaser1'>
-    </td>
-    </tr>
-  </table>
+The task is not simply image-quality evaluation, and it is not only visual style
+matching. World-level character compatibility is treated as a combination of:
 
-## 📢 News
-* **[Jun.26.2025]** DiffSim is accepted to ICCV 2025 🍀.
-* **[Dec.19.2024]** Release DiffSim paper and source codes.
+- visual style compatibility
+- semantic and world-rule compatibility
+- unknown-world rejection
 
-## Preparation
+This repository extends the DiffSim visual similarity framework with
+WorldDiffSim style retrieval and VLM-based world compatibility judging.
 
-### Dataset / Benchmarks Download
+## Motivation
 
-Please download any of the 7 benchmarks below for evaluation:
+A generated character can have a plausible anime appearance while still not
+belonging to a target world. For example, the character may have a similar
+drawing style but incompatible clothing, weapons, scene context, power system,
+or fictional rules.
 
-#### Sref
+WorldCharBench evaluates this harder world-level question:
 
-Sref is a benchmark we propose. We have collected 508 styles, each hand-picked by human artists and featuring four thematically distinct reference images, created using Midjourney’s Sref mode. Midjourney’s style reference feature allows users to guide the style or aesthetic of generated images by using external pictures or style seeds in their prompt.
-
-Please download the benchmark at [here](https://huggingface.co/datasets/yiren98/Sref).
-
-#### IP
-
-IP is a benchmark we propose. We have collected images of 299 IP characters and used advanced Flux models and the IP-Adapter to create several variants of each character with different consistency weights.
-
-Please download the benchmark at [here](https://huggingface.co/datasets/yiren98/IPref/tree/main).
-
-#### CUTE
-
-#### NIGHTS
-
-#### InstantStyle
-
-#### TID2013
-
-#### DreamBench++
-
-## Installation
-
-- Experiment System Info: Debian 5.4, Cuda 12.1
-- Evaluation Requirements: GPU inference with about 10k MB memory or CPU inference
-
-```bash
-conda create -n "diffsim" python=3.12.7
-conda activate diffsim
-pip3 install -r requirements.txt
+```text
+Given one or more candidate character images, which candidate world is the
+character most compatible with, or should it be rejected as unknown?
 ```
 
+## Main Components
 
-## Similarity Evaluation
-
-### DiffSim
-
-For evaluating each benchmark, please refer to the corresponding bash script. For example, you can evaluate DiffSim on CUTE dataset by `sh cute_main.sh`.
-
-The script and arguments details are as follows:
-
-```bash
-python -u cute_main.py --image_path "/tiamat-NAS/songyiren/dataset/CUTE/" --image_size 512 --target_block "up_blocks" --target_layer 0 --target_step 600 --similarity "cosine" --seed 2334 --metric "diffsim"
+```text
+worlddiffsim/       WorldDiffSim feature extraction, pooling, scoring, and IO
+diffsim/            DiffSim-based visual similarity implementation
+scripts/            Ranking, VLM judging, fusion, and evaluation scripts
+vlm_prompts/        Versioned VLM prompt protocols
+data/manifests/     Query, world-reference, and world-card manifests
+docs/               Experiment summaries and analysis notes
+paper_worldcharbench/
+                    Paper notes, bibliography, and planning materials
 ```
 
-- `--image_path`: Root path to the image dataset. Please modify to your downloaded folder.
-- `--image_size`: The image resolution.
-- `--target_block`: Specify which part of the UNet is used in DiffSim setting. ("up_blocks", "down_blocks" and "mid_blocks")
-- `--target_layer`: Specify which attention layer within `target_block` is used in DiffSim setting.
-- `--target_step`: Specify denosing step used in DiffSim setting.
-- `--metric`: Specify which metric to evaluate. ("diffsim", "clip_cross", "dino_cross")
+Large local assets are intentionally not tracked by Git:
 
-> Note: it may take more than 30 minutes to evaluate for a complete run on some benchmarks.
+```text
+data/queries/
+data/worlds/
+outputs/
+model weights
+virtual environments
+runtime caches
+```
 
-## Citation
-If you find this codebase useful for your research, please use the following entry.
-```BibTeX
+Only dataset manifests and documentation are tracked, so the repository stays
+small and reproducible.
+
+## Benchmark Data Format
+
+WorldCharBench uses three main manifest files:
+
+```text
+data/manifests/queries.json
+data/manifests/worlds.json
+data/manifests/world_cards.json
+```
+
+`queries.json` describes candidate character images and ground-truth labels.
+
+`worlds.json` lists reference images for each candidate world. These references
+are used by WorldDiffSim style retrieval.
+
+`world_cards.json` stores structured world descriptions for VLM judging. Each
+world card includes visual style, character attributes, scene/setting, and
+world-rule constraints.
+
+## Experiment Lines
+
+The current benchmark supports the following experiment lines.
+
+### 1. WorldDiffSim Style-Only
+
+WorldDiffSim compares query images against reference images from each candidate
+world using DiffSim-style diffusion features.
+
+```text
+world_style_score = mean(topk(pairwise_diffsim_scores))
+```
+
+This baseline tests whether visual style alone can identify the target world.
+
+### 2. VLM Joint Judge
+
+A VLM receives the query image, a world card, and optional reference images. It
+directly predicts:
+
+```text
+vlm_style_score
+semantic_score
+compatible_score
+final_label
+```
+
+Prompt protocol:
+
+```text
+vlm_prompts/joint_style_semantic_judge_v3.md
+```
+
+### 3. VLM Decomposed Style + Semantic Judge
+
+The VLM is asked to judge visual style and semantic compatibility separately.
+The two scores are then combined:
+
+```text
+vlm_decomposed_score = alpha * vlm_style_score + beta * vlm_semantic_score
+```
+
+Prompt protocols:
+
+```text
+vlm_prompts/decomposed_style_judge_v3.md
+vlm_prompts/decomposed_semantic_judge_v3.md
+```
+
+### 4. WorldDiffSim Style + VLM Semantic Fusion
+
+WorldDiffSim handles visual style retrieval, while the VLM handles semantic and
+world-rule compatibility.
+
+```text
+final_score = alpha * normalized_worlddiffsim_style_score
+            + beta  * vlm_semantic_score
+```
+
+This is the main interpretable fusion setting.
+
+### 5. WorldDiffSim-Guided VLM Semantic Reranking
+
+WorldDiffSim first retrieves the top candidate worlds. VLM semantic scores are
+then used to rerank only those candidates.
+
+```text
+candidates = TopK(WorldDiffSim_style_score, k)
+pred_world = argmax(VLM_semantic_score among candidates)
+```
+
+This setting uses WorldDiffSim for style recall and VLM semantics for final
+selection.
+
+## Quick Start
+
+Install dependencies in a Python environment:
+
+```powershell
+pip install -r requirements.txt
+pip install -r requirements-vlm.txt
+```
+
+For detailed Windows setup, local Qwen3-VL service instructions, and benchmark
+commands, see:
+
+```text
+README_worldcompat.md
+README_worlddiffsim.md
+ENV_SETUP.md
+```
+
+## Example Commands
+
+Run cache-only WorldDiffSim ranking from an existing pairwise cache:
+
+```powershell
+.\.venv\Scripts\python.exe -B scripts\rank_worlddiffsim_from_cache.py `
+  --worlds_json data\manifests\worlds.json `
+  --queries_json data\manifests\queries.json `
+  --cache_csv outputs\worldcompat_experiments\t1-t10\cache_worlddiffsim_pairwise.csv `
+  --output_csv outputs\worldcompat_experiments\t1-t10\01_worlddiffsim_style_ranking.csv `
+  --output_detail_csv outputs\worldcompat_experiments\t1-t10\01_worlddiffsim_style_detail.csv `
+  --topk 3 `
+  --query_agg all_pairs_topk
+```
+
+Run the VLM and fusion stages after the style ranking exists:
+
+```powershell
+.\.venv_official\Scripts\python.exe scripts\run_worldcompat_experiments.py `
+  --queries_json data\manifests\queries.json `
+  --worlds_json data\manifests\worlds.json `
+  --world_cards_json data\manifests\world_cards.json `
+  --output_dir outputs\worldcompat_experiments `
+  --experiment_name t1-t10 `
+  --vlm_provider openai_compatible `
+  --prompt_protocol strict_structured_prompt_v3 `
+  --alpha 0.4 `
+  --beta 0.6 `
+  --skip_style `
+  --num_reference_images 1 `
+  --joint_max_tokens 80 `
+  --request_timeout 300 `
+  --unknown_threshold 0.45
+```
+
+Run a mock smoke test without external VLM calls:
+
+```powershell
+.\.venv_official\Scripts\python.exe scripts\run_worldcompat_experiments.py `
+  --queries_json data\manifests\queries.json `
+  --worlds_json data\manifests\worlds.json `
+  --world_cards_json data\manifests\world_cards.json `
+  --output_dir outputs\worldcompat_experiments `
+  --experiment_name mock_debug `
+  --vlm_provider mock `
+  --limit_queries 1 `
+  --limit_refs_per_world 1 `
+  --num_reference_images 0
+```
+
+## Current Experiment Summary
+
+The current local experiment set is documented in:
+
+```text
+docs/WORLDCOMPAT_EXPERIMENT_SUMMARY_T1_T10.md
+docs/WORLDCOMPAT_EXPERIMENT_SUMMARY_T1_T10_ZH.md
+```
+
+The completed experiment contains known-world ranking cases, mismatch cases,
+and unknown-world rejection cases.
+
+## Relationship to DiffSim
+
+This project builds on DiffSim for diffusion-feature visual similarity. DiffSim
+is used as the basis for WorldDiffSim style scoring, but this repository adds a
+world-compatibility benchmark, world cards, VLM judging, fusion methods,
+unknown-world rejection, and experiment/evaluation scripts.
+
+If you use the DiffSim component, cite the original DiffSim work:
+
+```bibtex
 @article{song2024diffsim,
   title={Diffsim: Taming diffusion models for evaluating visual similarity},
   author={Song, Yiren and Liu, Xiaokang and Shou, Mike Zheng},
@@ -100,3 +244,9 @@ If you find this codebase useful for your research, please use the following ent
   year={2024}
 }
 ```
+
+## License and Attribution
+
+This repository contains code adapted from or built around the DiffSim project.
+Please follow the license requirements of the original DiffSim code and any
+third-party model or dataset used in your experiments.
